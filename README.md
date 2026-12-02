@@ -33,7 +33,7 @@ flutter build web
 No server? Choose "Open with sample data" on the sign-in screen.
 
 ## Honest status
-- The code was written without running it on a device. Run `flutter analyze` and `flutter test` first.
+- Run `flutter analyze` and `flutter test` first.
 
 ## Screens
 ![pulse-1-overview](docs/pulse-1-overview.jpg)
