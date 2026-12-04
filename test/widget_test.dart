@@ -31,7 +31,7 @@ void main() {
     await t.tap(find.text('Open with sample data'));
     await t.pumpAndSettle();
     expect(find.text('Overview'), findsWidgets);
-    expect(find.text('Revenue'), findsWidgets);
+    expect(find.text('REVENUE'), findsWidgets); // KpiCard upper-cases its label
   });
 
   testWidgets('orders tab lists rows and filters by status', (t) async {
