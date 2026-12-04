@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import 'package:provider/provider.dart';
+import '../models/order.dart';
 import '../state/dashboard_model.dart';
 import '../state/session_model.dart';
 import '../state/settings_model.dart';
