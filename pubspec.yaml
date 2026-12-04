@@ -1,5 +1,5 @@
 name: pulse_dashboard
-description: Responsive admin dashboard built with Flutter Web: orders, customers, settings, charts and a Relay REST backend.
+description: "Responsive admin dashboard built with Flutter Web: orders, customers, settings, charts and a Relay REST backend."
 publish_to: none
 version: 2.0.0
 environment:
