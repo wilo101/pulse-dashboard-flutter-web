@@ -23,7 +23,7 @@ ThemeData buildTheme({bool dense = false}) => ThemeData(
       colorScheme: const ColorScheme.light(primary: ink, secondary: vermilion, surface: paper, onSurface: ink),
       scaffoldBackgroundColor: paper,
       dividerColor: hairline,
-      cardTheme: const CardTheme(
+      cardTheme: const CardThemeData(
         color: Colors.transparent,
         elevation: 0,
         margin: EdgeInsets.zero,
